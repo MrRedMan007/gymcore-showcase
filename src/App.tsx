@@ -39,7 +39,7 @@ const DEMO_SCANS: Omit<ScanDemo, 'id'>[] = [
 
 const RELEASE_URL =
   'https://github.com/MrRedMan007/gymcore-showcase/releases/latest/download/GymCore.Setup.1.0.0.exe';
-const WHATSAPP_BASE = 'https://wa.me/21600000000';
+const WHATSAPP_BASE = 'https://wa.me/21651003216';
 
 const COPY = {
   fr: {
